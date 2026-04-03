@@ -1,4 +1,4 @@
-package org.thetestingacademy;
+package com.thetestingacademy;
 
 import org.openqa.selenium.firefox.FirefoxDriver;
 

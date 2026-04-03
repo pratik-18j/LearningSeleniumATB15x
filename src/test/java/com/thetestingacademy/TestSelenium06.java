@@ -1,4 +1,4 @@
-package org.thetestingacademy;
+package com.thetestingacademy;
 
 public class TestSelenium06 {
     public static void main(String[] args) {
