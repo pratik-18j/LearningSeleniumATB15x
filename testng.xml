@@ -2,10 +2,10 @@
 <suite name="Automation Suite">
     <test name="Smoke Tests">
         <classes>
-            <class name="com.thetestingacademy.task.KatalonTask"/>
+            <class name="com.thetestingacademy.task.T01_KatalonTask_25Feb"/>
         </classes>
         <classes>
-            <class name="com.thetestingacademy.task.TTA_Bank"/>
+            <class name="com.thetestingacademy.task.T02_TTA_Bank_27Feb"/>
         </classes>
     </test>
 </suite>

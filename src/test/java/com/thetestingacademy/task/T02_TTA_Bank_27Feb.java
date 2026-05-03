@@ -12,7 +12,7 @@ import org.testng.annotations.Test;
 
 import java.util.List;
 
-public class TTA_Bank {
+public class T02_TTA_Bank_27Feb {
 
 
     @Owner("Pratik")

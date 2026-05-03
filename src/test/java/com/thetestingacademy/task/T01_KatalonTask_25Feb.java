@@ -8,7 +8,7 @@ import org.openqa.selenium.chrome.ChromeDriver;
 import org.testng.Assert;
 import org.testng.annotations.Test;
 
-public class KatalonTask {
+public class T01_KatalonTask_25Feb {
 
     @Owner("Pratik")      //Owner of the test case
     @Severity(SeverityLevel.BLOCKER)
