@@ -40,6 +40,7 @@ public class T03_a_OrangeHRM_Table_improved_2Mar {
         if(headar_index == -1){
             System.out.println("Employee status column is not found");
         }
+
         List<WebElement> rows = driver.findElements(By.xpath("//div[@class=\"oxd-table-card\"]"));
         for (WebElement row : rows){
             List<WebElement> columns = row.findElements(By.xpath(".//div[@role=\"cell\"]"));
